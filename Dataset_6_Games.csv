@@ -1,0 +1,21 @@
+Game_ID,Date,Opponent,Location,Team_Points,Opponent_Points,Attendance,Result
+1,2024-01-01,Lakers,Home,91,101,2010,Loss
+2,2024-01-08,Celtics,Away,104,100,2181,Win
+3,2024-01-15,Bulls,Home,113,81,1975,Win
+4,2024-01-22,Heat,Away,99,103,2199,Loss
+5,2024-01-29,Knicks,Home,95,91,2475,Win
+6,2024-02-05,Warriors,Away,92,109,2282,Loss
+7,2024-02-12,Rockets,Home,113,85,1689,Win
+8,2024-02-19,Spurs,Away,105,81,2457,Win
+9,2024-02-26,Mavericks,Home,91,107,2186,Loss
+10,2024-03-04,Nets,Away,110,100,2457,Win
+11,2024-03-11,Bucks,Home,103,80,2062,Win
+12,2024-03-18,76ers,Away,107,91,2375,Win
+13,2024-03-25,Raptors,Home,95,105,2066,Loss
+14,2024-04-01,Suns,Away,95,101,1743,Loss
+15,2024-04-08,Jazz,Home,108,108,2331,Tie
+16,2024-04-15,Trail Blazers,Away,105,91,2004,Win
+17,2024-04-22,Nuggets,Home,88,104,1630,Loss
+18,2024-04-29,Clippers,Away,92,96,1984,Loss
+19,2024-05-06,Grizzlies,Home,108,106,2318,Win
+20,2024-05-13,Hawks,Away,87,106,2146,Loss
