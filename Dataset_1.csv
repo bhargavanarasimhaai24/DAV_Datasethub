@@ -1,0 +1,11 @@
+ID,Age,Gender,Income,Occupation,Years_Employed,Satisfaction_Level,Purchase_History
+1,25,M,50000,Engineer,2,0.8,High
+2,37,F,62000,Data Scientist,5,,Medium
+3,,M,45000,,3,0.6,Low
+4,29,F,54000,Product Manager,,0.7,High
+5,42,M,,Sales,8,0.5,Low
+6,55,F,100000,Executive,30,0.4,High
+7,23,M,52000,,1,0.7,Medium
+8,29,F,70000,Product Manager,6,0.9,High
+9,,M,200000,,13,,Low
+10,45,F,85000,Executive,,,High
